@@ -1,0 +1,512 @@
+/* =========================
+   RESET
+========================= */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f8fafc;
+}
+
+/* HEADER */
+header{
+    background-color: #0f172a;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 15px 40px;
+    flex-wrap: wrap;
+}
+
+/* LOGO SECTION */
+.logo-section{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* LOGO */
+.logo{
+    width: 15px;
+    height: 15px;
+}
+
+/* COMPANY NAME */
+.company-name{
+    color: white;
+    font-size: 14px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+/* NAVIGATION */
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+nav ul li a:hover{
+    background-color: orange;
+    border-radius: 5px;
+}
+
+/* =========================
+   LOGO SECTION
+========================= */
+
+.logo-section{
+ text-align: center;
+}
+
+.logo{
+    width: 100px;
+    height: auto;
+    display: block;
+    margin: auto;
+}
+
+.company-name{
+    color: white;
+    font-size: 16px;
+    margin-top: 8px;
+    font-weight: bold;
+}
+/* =========================
+   NAVIGATION
+========================= */
+
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+nav ul li{
+    margin: 10px 15px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover{
+    background-color: orange;
+    border-radius: 5px;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero{
+    background-image: url('https://images.unsplash.com/photo-1498050108023-c5249f4df085');
+    background-size: cover;
+    background-position: center;
+
+    height: 90vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.hero-content{
+    background-color: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero-content h2{
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero-content p{
+    font-size: 18px;
+}
+
+/* =========================
+   BUTTON
+========================= */
+
+.btn{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+
+    background-color: orange;
+    color: white;
+
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover{
+    background-color: darkorange;
+}
+
+/* =========================
+   SERVICES SECTION
+========================= */
+
+.services{
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services h2{
+    margin-bottom: 30px;
+}
+
+.service-container{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.service-box{
+    flex: 1;
+    min-width: 250px;
+
+    background-color: #5e5f60;
+    padding: 20px;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+.service-box:hover{
+    transform: translateY(-5px);
+}
+.service-box {
+    color: rgb(151, 141, 141); /* makes all text inside white */
+}
+
+/* Headings */
+.service-box h2 {
+    color: rgb(70, 67, 67);
+}
+
+/* Paragraphs */
+.service-box p {
+    color: rgb(57, 56, 56);
+}
+
+/* Icons (Font Awesome) */
+.service-box i {
+    color: rgb(112, 110, 110);
+}
+
+
+
+.service-box h3{
+    margin-bottom: 10px;
+}
+
+/* =========================
+   ABOUT PAGE HERO
+========================= */
+
+.about-hero{
+    background-image: url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 60vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color:white;
+}
+.page-content {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.8;
+    
+    color: white;
+}
+
+/* Headings */
+.page-content h2 {
+    font-size: 26px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    border-left: 5px solid white;
+    padding-left: 10px;
+    color: white;
+}
+
+/* Paragraphs */
+.page-content p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: white;
+}
+.about-overlay{
+    background-color: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* =========================
+   SERVICES PAGE HERO
+========================= */
+
+.services-hero{
+    background-image: url('https://images.unsplash.com/photo-1552664730-d307ca884978');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 60vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.services-overlay{
+    background-color:rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* =========================
+   CONTACT PAGE HERO
+========================= */
+
+.contact-hero{
+    background-image: url('https://images.unsplash.com/photo-1521791136064-7986c2920216');
+
+    background-size: cover;
+    background-position: center;
+
+    height: 60vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+.contact-overlay{
+    background-color: rgba(0,0,0,0.6);
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* =========================
+   PAGE CONTENT
+========================= */
+
+.page-content{
+    padding: 50px 20px;
+    line-height: 1.8;
+}
+
+.page-content h2{
+    color: #2563eb;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* =========================
+   CONTACT FORM
+========================= */
+
+.contact-form{
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-form label{
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.contact-form button{
+    background-color: orange;
+    color: white;
+
+    border: none;
+    padding: 12px 20px;
+
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.contact-form button:hover{
+    background-color: darkorange;
+}
+
+/* =========================
+   CONTACT DETAILS
+========================= */
+
+.contact-details{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    padding: 40px 20px;
+}
+
+.detail-box{
+    background-color: #e2e8f0;
+
+    padding: 20px;
+    border-radius: 10px;
+
+    min-width: 250px;
+    text-align: center;
+}
+
+.detail-box i{
+    font-size: 40px;
+    color: #2563eb;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background-color: #0f172a;
+    color: white;
+
+    padding: 30px 20px;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.footer-box{
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-box h3{
+    margin-bottom: 15px;
+}
+
+.social-icons a{
+    color: white;
+    margin-right: 10px;
+    font-size: 25px;
+}
+
+.social-icons a:hover{
+    color: orange;
+}
+
+/* =========================
+   GOOGLE MAP
+========================= */
+
+iframe{
+    width: 100%;
+    height: 200px;
+    border: 0;
+}
+
+/* =========================
+   COPYRIGHT
+========================= */
+
+.copyright{
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:768px){
+
+    .logo-section{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav ul{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-content h2{
+        font-size: 30px;
+    }
+
+    .service-container{
+        flex-direction: column;
+    }
+
+    .footer-container{
+        flex-direction: column;
+    }
+
+    .contact-details{
+        flex-direction: column;
+        align-items: center;
+    }
+
+}
